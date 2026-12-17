@@ -19,6 +19,10 @@ Space for seperate paragraphs
 ## CAD Model - Stainless Steel 17-4 PH
 
 ## Photos
+![Pliers in Action](/assets/img/Truck_Hanger_Front.JPG)
+![Pliers with Resistor](/assets/img/Truck_Hanger_Back.JPG)
+![Pliers Closeup](/assets/img/Truck_Hanger_Skateboard.JPG)
+![Pliers Closeup](/assets/img/Skateboard_with_Wheels.JPG)
 
 ## Forces Table
 
