@@ -2,8 +2,8 @@
 title: "Generative Design Skateboard Truck"
 excerpt: "Skateboard truck hanger created with generative design and powder printed"
 header:
-  image: /assets/img/Pliers_with_Resistor.JPG
-  teaser: /assets/img/Pliers_with_Resistor.JPG
+  image: /assets/img/Truck_Hanger_Skateboard.JPG
+  teaser: /assets/img/Truck_Hanger_Skateboard.JPG
 toc: true
 toc_label: "Table of Contents"
 toc_sticky: true
