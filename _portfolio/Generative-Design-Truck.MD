@@ -14,15 +14,17 @@ Reflection here
 
 Space for seperate paragraphs
 
-## CAD Model - Aluminum ALSi10Mg 
+## CAD Model - Aluminum AlSi10Mg 
 
 ## CAD Model - Stainless Steel 17-4 PH
 
 ## Photos
-![Pliers in Action](/assets/img/Truck_Hanger_Front.JPG)
-![Pliers with Resistor](/assets/img/Truck_Hanger_Back.JPG)
-![Pliers Closeup](/assets/img/Truck_Hanger_Skateboard.JPG)
-![Pliers Closeup](/assets/img/Skateboard_with_Wheels.JPG)
+![Truck Hanger Front](/assets/img/Truck_Hanger_Front.JPG)
+![Truck Hanger Back](/assets/img/Truck_Hanger_Back.JPG)
+![Truck hanger attached to skateboard](/assets/img/Truck_Hanger_Skateboard.JPG)
+![Truck hanger attached to skateboard with wheels on](/assets/img/Skateboard_with_Wheels.JPG)
+![Wheels turning](/assets/img/Turning.gif)
+![Motor rotating](/assets/img/Motor_Rotating.gif)
 
 ## Forces Table
 
