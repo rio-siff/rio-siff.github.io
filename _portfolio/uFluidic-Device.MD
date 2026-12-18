@@ -1,6 +1,6 @@
 ---
 title: "Microfluidic Device"
-excerpt: "Multi-material needle nose pliers capable of picking up resistors."
+excerpt: "Microfluidic device that separates particles based on size"
 header:
   image: /assets/img/uFluidic_Cast.JPG
   teaser: /assets/img/uFluidic_Cast.JPG
