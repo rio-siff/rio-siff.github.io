@@ -45,4 +45,5 @@ The particles cannot have a diameter greater than the pinch section width or be 
 Click the image above to watch the video.
 
 ![Testing 1](/assets/img/Testing_1.JPG)
+
 ![Testing 2](/assets/img/Testing_2.JPG)
