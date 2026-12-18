@@ -40,7 +40,6 @@ For these reasons, I believe that parts requiring a high level of safety, parts 
 ![Motor rotating](/assets/img/Motor_Rotating.gif)
 
 ## Forces Table
-## Forces Table
 
 | Force | Magnitude | Location Where the Force was Applied | Reasoning |
 | --- | --- | --- | --- |
