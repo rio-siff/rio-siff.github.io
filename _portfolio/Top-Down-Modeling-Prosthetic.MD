@@ -1,5 +1,5 @@
 ---
-title: "Top-Dow Modeling Prosthetic"
+title: "Top-Down Modeling Prosthetic"
 excerpt: "An ultrasound probe holder device for ER nurse Ellie."
 header:
   image: /assets/img/Slim_Probe_Cast.JPG
