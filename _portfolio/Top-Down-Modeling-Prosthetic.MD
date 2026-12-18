@@ -1,9 +1,9 @@
 ---
-title: "Multi-Material Pliers"
-excerpt: "Multi-material needle nose pliers capable of picking up resistors."
+title: "Top-Dow Modeling Prosthetic"
+excerpt: "An ultrasound probe holder device for ER nurse Ellie."
 header:
-  image: /assets/img/Pliers_with_Resistor.JPG
-  teaser: /assets/img/Pliers_with_Resistor.JPG
+  image: /assets/img/Slim_Probe_Cast.JPG
+  teaser: /assets/img/Slim_Probe_Cast.JPG
 toc: true
 toc_label: "Table of Contents"
 toc_sticky: true
@@ -21,12 +21,19 @@ Many factors went into choosing my design. I thought that having two different p
 
 Testing the device with Ellie was very helpful. Ellie did not like my design, and she said it felt awkward. She rotated it around 180 degrees vertically so that the hand brace was under her palm and shared that she preferred that version. 
 
+![Testing with Ellie](/assets/img/Ellie_Top.JPG) ![Testing with Ellie](/assets/img/Ellie_Bottom.JPG)
 
 ## Limitations
 Based on Ellie’s feedback, if I were to continue the project, I would change the location of the hand brace to be below her palm. If I had more time, I would add degrees of freedom to the device so that Ellie could rotate the probe. Ideally, the probe holder would be able to rotate but then lock into position to maintain stability. In addition, I would like to explore universal solutions that could hold a variety of different sized probes. 
 
 ## Material Choice
 I used Formlabs Clear Resin V5 for the upper hand brace and PLA for the slim and large probe holders. I chose these materials due to their ready availability in the Digital Fabrication Lab and because they were safe for the brief skin contact on testing day. However, for regular use in an emergency room, I would print the upper hand brace with Formlabs Tough 1500 Resin, which is certified biocompatible for extended skin contact and would hold up well to frequent wiping. I would also print the slim and large probe holders with PETG, which also holds up well to frequent wiping and is more gentle on the ultrasound probes than PLA. 
+
+![Device](/assets/img/Device_for_Ellie.JPG)
+
+![Slim Probe Holder](/assets/img/Slim_Probe_Cast.JPG)
+
+![Large Probe Holder](/assets/img/Large_Probe_Cast.JPG)
 
 ## CAD Model
 
