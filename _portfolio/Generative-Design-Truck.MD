@@ -31,6 +31,7 @@ For these reasons, I believe that parts requiring a high level of safety, parts 
 <iframe src="https://vanderbilt643.autodesk360.com/shares/public/SH0b002QT4f665d759cf35907b5b09677fdb?mode=embed" width="640" height="480" allowfullscreen="true" webkitallowfullscreen="true" mozallowfullscreen="true"  frameborder="0"></iframe>
 
 ## Photos
+![Truck Hanger Front](/assets/img/Render_Skate.PNG)
 ![Truck Hanger Front](/assets/img/Truck_Hanger_Front.JPG)
 ![Truck Hanger Back](/assets/img/Truck_Hanger_Back.JPG)
 ![Truck hanger attached to skateboard](/assets/img/Truck_Hanger_Skateboard.JPG)
