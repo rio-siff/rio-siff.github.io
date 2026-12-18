@@ -2,8 +2,8 @@
 title: "Microfluidic Device"
 excerpt: "Multi-material needle nose pliers capable of picking up resistors."
 header:
-  image: /assets/img/Pliers_with_Resistor.JPG
-  teaser: /assets/img/Pliers_with_Resistor.JPG
+  image: /assets/img/uFluidic_Cast.JPG
+  teaser: /assets/img/uFluidic_Cast.JPG
 toc: true
 toc_label: "Table of Contents"
 toc_sticky: true
@@ -37,6 +37,12 @@ Resin printing is used compared to other manufacturing techniques because of the
 To handle a wider range of particle sizes, I can increase separation with a larger mold for a larger glass slide. I could decrease the pinch segment width and lengthen the narrow enhancing segment. Based on testing, I can also have the outlet guide rails start earlier than 3mm from the end of the snake wall, for example, 1 mm from the snake wall, to ensure the particles enter the correct outlets. I could also add a third snake segment and more outlet holes for the wider range of particles. 
 
 The particles cannot have a diameter greater than the pinch section width or be greater than the channel height. For the lower limit, they cannot be so small that they are attracted by electrostatic forces to each other or the wall, which would change the position of the particles.
+
+## Demonstration Video
+
+[![UFluidic Testing](https://img.youtube.com/vi/yY1GPqDhDdI/0.jpg)](https://youtu.be/yY1GPqDhDdI)
+
+Click the image above to watch the video.
 
 ![Testing 1](/assets/img/Testing_1.JPG)
 ![Testing 2](/assets/img/Testing_2.JPG)
